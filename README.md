@@ -6,7 +6,7 @@ Publicly hosted legal and privacy policies for apps published by **ShahForge**, 
 
 | App | Policy Type | Package ID | Version / Scope | Effective Date | Live URL | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Breaker** | Privacy Policy | `com.shahforge.breaker` | v1.0 · Offline & Ad-Free | 26 November 2026 | [View Policy](https://shahforge1.github.io/shahforge-policies/breaker.html) | [`shahforge-policies/breaker.html`](shahforge-policies/breaker.html) |
+| **Breaker** | Privacy Policy | `com.shahforge.breaker` | v3.0 · Non-Personalised G-Rated Ads & Optional Online Play | 30 December 2026 | [View Policy](https://shahforge1.github.io/shahforge-policies/breaker.html) | [`shahforge-policies/breaker.html`](shahforge-policies/breaker.html) |
 
 ## Adding a New Policy
 

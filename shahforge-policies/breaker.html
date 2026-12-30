@@ -17,9 +17,7 @@
       --green: #4ade80;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -48,11 +46,7 @@
       margin-bottom: 8px;
     }
 
-    h1 {
-      margin: 0 0 8px 0;
-      font-size: 28px;
-      letter-spacing: -0.02em;
-    }
+    h1 { margin: 0 0 8px 0; font-size: 28px; letter-spacing: -0.02em; }
 
     .meta {
       color: var(--muted);
@@ -62,21 +56,8 @@
       border-bottom: 1px solid var(--border);
     }
 
-    h2 {
-      font-size: 18px;
-      margin: 24px 0 8px 0;
-      color: var(--text);
-    }
-
-    p,
-    li {
-      color: #d4d4d4;
-      font-size: 15px;
-    }
-
-    ul {
-      padding-left: 20px;
-    }
+    h2 { font-size: 18px; margin: 24px 0 8px 0; color: var(--text); }
+    p, li { color: #d4d4d4; font-size: 15px; }
 
     .badge {
       display: inline-block;
@@ -97,6 +78,8 @@
       color: var(--muted);
       font-size: 13px;
     }
+
+    a { color: var(--amber); }
   </style>
 </head>
 
@@ -105,55 +88,33 @@
     <div class="brand">ShahForge</div>
     <h1>Privacy Policy: Breaker</h1>
     <div class="meta">
-      Package ID: <code>com.shahforge.breaker</code> &middot; Effective Date: 26 November 2026<br>
-      <span class="badge">v1.0 &middot; Offline &amp; Ad-Free</span>
+      Package ID: <code>com.shahforge.breaker</code> &middot; Effective Date: 30 December 2026<br>
+      <span class="badge">v3.0 · Non-Personalised G-Rated Ads &amp; Optional Online Play</span>
     </div>
 
     <h2>1. Overview</h2>
-    <p>
-      <strong>Breaker</strong> is developed and published by <strong>ShahForge</strong>.
-      Version 1.0 of Breaker is a self-contained, offline, ad-free game that does not collect personal information.
-    </p>
+    <p>Breaker is developed and published by Shah Forge Pty Ltd. Version 3.0 is designed for calm, privacy-respecting play with no user account, no login, no voice or text chat, and no location tracking.</p>
 
-    <h2>2. Information We Collect</h2>
-    <p>
-      Version 1.0 of Breaker collects <strong>no personal data</strong>, usage analytics, crash telemetry,
-      precise or coarse location data, or advertising identifiers.
-    </p>
-    <ul>
-      <li>No user account or sign-in is required.</li>
-      <li>No data is transmitted to ShahForge servers or third-party trackers.</li>
-    </ul>
+    <h2>2. Information Handled</h2>
+    <p>Breaker collects no name, email address, phone number, precise or coarse location, or cross-app tracking profile. Game progress and settings are saved locally on your device and can be reset anytime in Settings. Endless Rift Global Leaderboard sharing is enabled by default and can be switched off during onboarding or anytime in Settings; when enabled, Breaker submits only a random anonymous install ID, a kid-safe auto-generated callsign (such as GoldNail-42, re-rollable anytime), and your Endless Rift best floor verification metrics to https://breaker-api.shahf.com. Online Rival Duels use temporary WebSocket rooms on wss://breaker-api.shahf.com whose state is discarded immediately when each match ends. Optional local Spike inactivity reminders run strictly on device after 3 or more days away with zero push notification servers or tokens, and can be switched off anytime in Settings.</p>
 
-    <h2>3. Local Device Storage</h2>
-    <p>
-      Your campaign progress, S-Coins balance, tool upgrade levels, achievements, and audio/haptic settings are
-      stored strictly locally on your device. You can erase all local progress at any time through
-      <strong>Settings &rarr; Reset Campaign Progress</strong> inside the app, or by uninstalling the game.
-    </p>
+    <h2>3. Device Permissions &amp; Local Storage</h2>
+    <p>Internet (INTERNET) for passive non-personalised banner ads, optional Endless Rift Global Leaderboard sync, and live Online Rival Duels; Vibration (VIBRATE) for optional tactile haptics; Local Notifications (POST_NOTIFICATIONS on Android and iOS Alerts) only when Reminder Notifications are enabled in Settings.</p>
 
-    <h2>4. Advertising &amp; Future Updates (v2.0+)</h2>
-    <p>
-      Version 1.0 contains <strong>no advertisements</strong> and bundles no advertising SDKs.
-      If a future version (such as Version 2.0) introduces optional advertising services like Google AdMob,
-      those third-party SDKs may process device identifiers (such as Google Advertising ID) and diagnostic
-      signals to deliver and measure ads. We will update this Privacy Policy and the app store Data Safety
-      disclosures before any version containing ads is published.
-    </p>
+    <h2>4. Third-Party Services</h2>
+    <p>Google AdMob (Google Mobile Ads SDK) displays a single passive, non-invasive bottom banner configured strictly for non-personalised, G-rated ads (nonPersonalizedAds: true, MaxAdContentRating.g). Google Mobile Ads SDK may process device identifiers, coarse network/IP diagnostics, crash logs, and ad impression diagnostics solely to deliver, cap, measure, and prevent fraud on non-personalised ads under Google&#39;s Privacy Policy (https://policies.google.com/privacy). Breaker does not track you across apps or websites owned by other companies. Cloudflare Workers and D1 (https://breaker-api.shahf.com) host the optional Endless Rift Global Leaderboard and transient Online Rival Duel match relays.</p>
 
     <h2>5. Children's Privacy</h2>
-    <p>
-      Breaker Version 1.0 does not collect, store, or transmit personal data from children or any other users.
-    </p>
+    <p>We do not knowingly collect personal information from children. If you believe a child has submitted personal data to us, contact us and we will promptly delete it.</p>
 
-    <h2>6. Contact</h2>
-    <p>
-      If you have questions about this Privacy Policy, please reach out to ShahForge via the developer
-      contact email shown on the Breaker store listing or via GitHub (<code>shahforge1</code>).
-    </p>
+    <h2>6. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy when new app versions introduce additional features or permissions. Any material changes will be reflected by updating the Effective Date above.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have questions about this Privacy Policy, contact ShahForge at <a href="mailto:admin@shahf.com">admin@shahf.com</a>.</p>
 
     <footer>
-      &copy; 2026 ShahForge. All rights reserved.
+      &copy; 2026 ShahForge. Hosted at shahforge1.github.io.
     </footer>
   </main>
 </body>
